@@ -1,0 +1,20 @@
+# Dados e imagens
+Crescimento_1/
+*.zip
+
+# Modelos
+*.pt
+
+# Videos
+*.mp4
+
+# Resultados gerados (graficos)
+*.png
+
+# Cache
+.cache/
+__pycache__/
+
+# IDE
+opencode/
+.vscode/
